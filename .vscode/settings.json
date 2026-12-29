@@ -1,0 +1,23 @@
+{
+  "C_Cpp.intelliSenseEngine": "default",
+  "idf.espIdfPathWin": "c:\\Users\\Luis_David\\ESP32\\Espressif\\frameworks\\esp-idf-v5.5.2",
+  "idf.pythonInstallPath": "c:\\Users\\Luis_David\\ESP32\\Espressif\\tools\\tools\\idf-python\\3.11.2\\python.exe",
+  "idf.openOcdConfigs": [
+    "board/esp32c6-builtin.cfg"
+  ],
+  "idf.portWin": "COM6",
+  "idf.toolsPathWin": "c:\\Users\\Luis_David\\ESP32\\Espressif\\tools",
+  "idf.customExtraVars": {
+    "IDF_TARGET": "esp32c6",
+    "OPENOCD_USB_ADAPTER_LOCATION": "2-1"
+  },
+  "clangd.path": "c:\\Users\\Luis_David\\ESP32\\Espressif\\tools\\tools\\esp-clang\\esp-19.1.2_20250312\\esp-clang\\bin\\clangd.exe",
+  "clangd.arguments": [
+    "--background-index",
+    "--query-driver=**",
+    "--compile-commands-dir=c:\\Users\\Luis_David\\Documents\\ESP32-IDF\\MiProyectoLed_XIAO\\proyecto-led\\build"
+  ],
+  "idf.flashType": "UART",
+  "idf.currentSetup": "C:/Users/Luis_David/ESP32/Espressif/frameworks/esp-idf-v5.5.2/",
+  "idf.port": "COM6"
+}
